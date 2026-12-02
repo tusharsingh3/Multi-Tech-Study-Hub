@@ -8,6 +8,7 @@ Goal: move from developer to Senior / Lead roles. 26 weeks of prep (03 Dec 2026 
 - Open the current month's `checklist.md` and tick items daily (day → topic → subtopic).
 - Week = Mon–Sun (Week 1 is the partial Thu–Sun). Each Sunday: weekly review + catch-up slot.
 - Log DSA in [dsa-tracker.md](dsa-tracker.md); add 5 Q&A weekly to [interview-qa.md](interview-qa.md).
+- Tutorials + courses per topic (Hindi YouTube first, Udemy links): [Resources.md](Resources.md).
 - If a week slips, do not compress later weeks silently: shift dates in this folder or cut scope (cut reading before DSA or build).
 
 ## Daily template (14 hr/wk)

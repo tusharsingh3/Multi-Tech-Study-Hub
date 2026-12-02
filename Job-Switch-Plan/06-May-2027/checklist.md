@@ -194,7 +194,7 @@ Course/resource: No course
 ## Week 25
 **Stack revision · 17 May – 23 May 2027 · DSA: Timed mixed: design/data-structure**
 
-Course/resource: Use this hub: JavaScript/roadmap.md + notes.md
+Course/resource: your own JavaScript notes / MDN / javascript.info
 
 ### Day 166 · Mon 17 May 2027 · 90 min
 - [ ] **DSA · 45 min** — Insert Delete GetRandom O(1)
@@ -204,7 +204,7 @@ Course/resource: Use this hub: JavaScript/roadmap.md + notes.md
 - [ ] **Stack revision · 45 min** — JavaScript core
   - [ ] Closures, this, prototypes
   - [ ] Event loop and async ordering
-  - [ ] Revise via JavaScript/roadmap.md
+  - [ ] Revise from your own notes / javascript.info
   - [ ] 10 output-prediction questions
 
 ### Day 167 · Tue 18 May 2027 · 90 min
