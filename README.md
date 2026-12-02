@@ -9,6 +9,7 @@ Each tech folder contains:
 
 ## Active
 - JavaScript/
+- Job-Switch-Plan/ — day-wise 26-week prep plan (Dec 2026 – May 2027) + interview phase; tick `checklist.md` in each month folder
 
 ## Planned
 - React/
