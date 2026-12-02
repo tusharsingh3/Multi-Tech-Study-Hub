@@ -1,20 +1,11 @@
 # Multi-Tech-Study-Hub
 
-Study hub for multiple tech stacks — notes, roadmaps, interview prep.
+Study tracker for my job-switch prep (Dec 2026 – Aug 2027).
 
-Each tech folder contains:
-- `roadmap.md` — topic checklist, completion tracked explicitly
-- `notes.md` — theory notes, ordered per roadmap
-- `interview.md` — interview Q&A, senior-level concepts
+## Contents
+- [Job-Switch-Plan/](Job-Switch-Plan/README.md) — day-wise 26-week prep plan (03 Dec 2026 – 30 May 2027) + Jun–Aug 2027 interview phase
+  - One folder per month; tick `checklist.md` daily (day → topic → subtopic)
+  - [dsa-tracker.md](Job-Switch-Plan/dsa-tracker.md) — LeetCode log
+  - [interview-qa.md](Job-Switch-Plan/interview-qa.md) — weekly Q&A log
 
-## Active
-- JavaScript/
-- Job-Switch-Plan/ — day-wise 26-week prep plan (Dec 2026 – May 2027) + interview phase; tick `checklist.md` in each month folder
-
-## Planned
-- React/
-- NodeJS/
-- SQL/
-- MySQL/
-- CSharp/
-- DotNet/
+Checked = explicitly confirmed complete by me. Never auto-marked.
